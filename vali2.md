@@ -1,4 +1,4 @@
-<style type="text/css">
+	<style type="text/css">
 		.hidden {
 			display:none;
 		}
@@ -27,10 +27,10 @@
 			background-color:lightcoral;
 		}
 	</style>
-</head>
-<body>
+	</head>
+	<body>
 
-<form>
+	<form>
 	
 	<fieldset>
 	<label for="vorname" class="hidden">Vorname:</label>
@@ -39,9 +39,9 @@
 
 	<button>Abschicken</button>
 
-</form>
+	</form>
 
-<script>
+	<script>
 	function checkInput(inputText) {
 		if(inputText.length > 4) {
 			$$('fieldset')[0].className = "correct"
