@@ -1,9 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<title>Formular</title>
-	<script type="text/javascript" src="tools.js"></script>
-	<style type="text/css">
+<style type="text/css">
 		.hidden {
 			display:none;
 		}
