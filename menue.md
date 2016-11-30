@@ -1,4 +1,4 @@
-$(function(){
+	$(function(){
 	//1
 	$("#mainmenu li a").removeClass();
 	$("#mainmenu li a").first("a").addClass("active");
