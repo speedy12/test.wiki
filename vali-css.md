@@ -1,4 +1,4 @@
-		.hint {
+	.hint {
 			font:0.9em sans-serif;
 			color:#fe2956;
 			position:absolute;
@@ -11,4 +11,5 @@
 			display:block;
 		}
 		.error input[type] {
-			
+			border-color: #fe2956;
+		}
