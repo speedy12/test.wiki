@@ -1,4 +1,4 @@
-//opacity
+    //opacity
     <script src="http://cdnjs.cloudflare.com/ajax/libs/gsap/latest/TweenMax.min.js"></script>
     <script>
       function onReady(){
@@ -25,7 +25,7 @@
 
 
 
-//bildertausch
+    //bildertausch
       function onReady(){
 
         TweenMax.set("h2, .book_w_slide,#myImage",{opacity:0});
@@ -57,7 +57,7 @@
         //var rnd = Math.round(Math.random()*10)%4+1;
 
         $("#myImage").attr("src","art/slide" + rand + ".png");
-console.log(rand);
+    console.log(rand);
 
       }
         
@@ -73,7 +73,7 @@ function rand(min, max) {
 
 
 
-// buttons einfaden von links
+    // buttons einfaden von links
 
       function onReady(){
         TweenMax.set(".slide span, #btnAnalize",{position:"absolute", left: "0px", opacity:0});
