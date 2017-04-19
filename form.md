@@ -5,7 +5,7 @@
 			<td><input type="text" name="name" value="<?php echo $_SESSION["reg_name"]; ?>"/></td>
 			<td>VORNAME</td>
 			<td><input type="text" name="vorname" value="<?php echo $_SESSION["reg_vorname"]; ?>"/>
- </td>
+		 </td>
 		</tr>
 		<tr>
 			<td>E-MAIL</td>
@@ -25,5 +25,5 @@
 			<td></td>
 			<td></td>
 		</tr>
-	</table>
-        </form>
+			</table>
+       		 </form>
