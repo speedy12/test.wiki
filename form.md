@@ -1,4 +1,4 @@
-<?php
+  <?php
 
 $ihre_emailadresse = 'bjoern.weitzsaecker@gmx.de';
 
