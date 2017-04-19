@@ -27,3 +27,22 @@
 		</tr>
 			</table>
        		 </form>
+
+	________________________________
+	
+	<form method="POST" action="cmd/cmd.login.php">
+	<table class="formStyle">
+		<tr>
+			<td>BENUTTERNAME</td>
+			<td><input type="text" name="user" /></td>
+		</tr>
+		<tr>
+			<td>PASSWORT</td>
+			<td><input type="password" name="pass" /></td>
+		</tr>
+		<tr>
+			<td><input type="submit" /></td>
+			<td></td>
+		</tr>
+		</table>
+	</form>
