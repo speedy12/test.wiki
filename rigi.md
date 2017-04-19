@@ -77,14 +77,14 @@
 	}
 
 	function generateSalt(){
-  $characters = '0123456789abcdef';
-  $length = 64; 
+  		$characters = '0123456789abcdef';
+  		$length = 64; 
 
-  $string = '';
-  for ($max = mb_strlen($characters) - 1, $i = 0; $i < $length; ++ $i)
-  {
-    $string .= mb_substr($characters, mt_rand(0, $max), 1);
-  }
-  return $string;
+ 		 $string = '';
+ 		 for ($max = mb_strlen($characters) - 1, $i = 0; $i < $length; ++ $i)
+ 		 {
+  		  $string .= mb_substr($characters, mt_rand(0, $max), 1);
+  		}
+ 		 return $string;
 	}
 	?>
